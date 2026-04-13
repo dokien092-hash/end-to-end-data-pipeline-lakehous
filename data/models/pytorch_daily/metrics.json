@@ -1,0 +1,33 @@
+{
+  "config": {
+    "start_date": "2025-09-01",
+    "end_date": "2025-11-30",
+    "test_start_date": "2025-11-01",
+    "test_end_date": "2025-11-30",
+    "batch_size": 32,
+    "epochs": 300,
+    "lr": 0.001,
+    "hidden_dim": 128,
+    "dropout": 0.15,
+    "seed": 42,
+    "out_dir": "data/models/pytorch_daily",
+    "log_transform": true,
+    "lag_days_csv": "1,7",
+    "rolling_window": 7,
+    "patience": 40,
+    "database_url": "postgresql+psycopg2://postgres:postgres@postgres:5432/taxi_db"
+  },
+  "rows": {
+    "train_days": 55,
+    "test_days": 30
+  },
+  "targets": [
+    "trip_count",
+    "revenue"
+  ],
+  "mae_trip_count": 9973.70703125,
+  "mae_revenue": 327049.53125,
+  "mape_trip_count_pct": 8.706414699554443,
+  "mape_revenue_pct": 10.420706868171692,
+  "best_test_loss": 0.49925893545150757
+}
