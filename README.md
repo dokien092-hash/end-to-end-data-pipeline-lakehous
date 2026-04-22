@@ -12,6 +12,10 @@ Hệ thống **không dùng ML prediction**; Forecast/Analytics dựa trên th�
   - **Streamlit**: UI Dashboard/Forecast/Analytics gọi API
 - **Realtime demo**: generator bơm dữ liệu giả lập trực tiếp vào ClickHouse để UI có “live data”
 
+## Kiến trúc (high-level)
+
+![High-level Lakehouse Analytics Architecture](docs/images/graph.png)
+
 ## Chạy nhanh (Docker Compose)
 Yêu cầu: Docker Desktop.
 
